@@ -70,7 +70,7 @@ My-Portfolio/
 ├── style.css           # All styles
 ├── script.js           # Animations, chatbot, charts
 ├── assets/             # Images & certificates
-├── Raj_Samrendra_Kumar_Resume.pdf  # Updated Resume PDF
+├── main_resume.pdf     # Updated Resume PDF
 └── README.md
 ```
 

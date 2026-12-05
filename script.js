@@ -505,8 +505,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 chips: ['🏢 Internship', '🎓 Education', '🛠️ Skills', '🔥 Special Offer']
             },
             {
-                keys: ['cert','certification','certificate','nvidia','microsoft','oracle','aws','deloitte'],
-                reply: "📜 Raj holds verified certifications from Microsoft (Azure AI Engineer Associate AI-102, Azure Data Scientist DP-100, Fabric Data Engineer, Cloud & AI Fundamentals), NVIDIA (Building RAG Agents with LLMs), Oracle (Generative AI Professional, Data Science, AI Foundation), Deloitte, and AWS!",
+                keys: ['cert','certification','certificate','nvidia','microsoft','oracle','aws','deloitte','iabac','nasscom','datamites','nptel'],
+                reply: "📜 Raj holds 18+ verified certifications across Microsoft (Azure AI Apps & Agents Developer Associate, Azure AI Engineer AI-102, Azure Data Scientist DP-100, Fabric Data Engineer, AZ-900, AI-900, PL-900), NVIDIA (Building RAG Agents with LLMs), Oracle (Agentic AI Foundations, OCI GenAI Professional, Data Science, AI Foundations, Data Platform), IABAC (Certified AI Expert, Data Science Foundation), MeitY FutureSkills Prime & NASSCOM (AI Engineer Gold), DataMites, Deloitte, AWS, and NPTEL IIT Kharagpur!",
                 chips: ['💼 Projects', '🛠️ Skills', '📞 Contact']
             },
             {

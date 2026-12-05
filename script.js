@@ -232,6 +232,11 @@ document.addEventListener('DOMContentLoaded', () => {
     createSparkline('spark4', [45, 52, 38, 70, 65, 85, 92], '#FFB800'); // Time Series
     createSparkline('spark5', [30, 60, 45, 75, 55, 90, 85], '#00F5FF'); // Stock
     createSparkline('spark6', [20, 40, 60, 50, 80, 70, 95], '#FFB800'); // JARVIS
+    createSparkline('spark7', [62, 74, 83, 89, 94, 98, 99], '#00F5FF'); // Breast Cancer MLP
+    createSparkline('spark8', [35, 48, 60, 72, 81, 88, 93], '#FFB800'); // Box-Cox & Loan Prep
+    createSparkline('spark9', [42, 50, 58, 63, 68, 72, 74], '#00F5FF'); // Diabetes Logistic
+    createSparkline('spark10', [40, 55, 64, 72, 79, 85, 88], '#FFB800'); // Advertising OLS
+    createSparkline('spark11', [30, 45, 55, 68, 76, 84, 91], '#00F5FF'); // K-Means & 3-Sigma EDA
 
     // --- ADVANCED THREE.JS NEURAL NETWORK BACKGROUND ---
     const initThreeJS = () => {
@@ -485,13 +490,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 chips: ['🐙 GitHub', '💼 LinkedIn', '🏠 Main Menu']
             },
             {
-                keys: ['skill','tech','stack','know','language','python','tool'],
-                reply: "🛠️ Raj's tech stack:\n\n• Programming: Python, Java, C, SQL\n• AI / ML: TensorFlow, Scikit-Learn, NLP, Computer Vision, Generative AI, Agentic AI, AI Agents, Langflow\n• Data Science: Pandas, NumPy, Matplotlib, Seaborn, Feature Engineering, Model Evaluation\n• Frameworks & APIs: FastAPI, LangChain, LangGraph, Streamlit\n• Databases: MongoDB, ChromaDB\n• Tools & Platforms: Git, Tableau, Power BI, Microsoft Azure",
+                keys: ['skill','tech','stack','know','language','python','tool','stat','statistics','math'],
+                reply: "🛠️ Raj's tech stack:\n\n• Programming: Python, Java, C, SQL\n• AI / ML: TensorFlow, Scikit-Learn, NLP, Computer Vision, Generative AI, Agentic AI, AI Agents, Langflow\n• Data Science & Statistics: Pandas, NumPy, SciPy (Box-Cox), Matplotlib, Seaborn, Statistical Modeling, IQR / 3-Sigma / Z-Score, Feature Engineering, Model Evaluation\n• Frameworks & APIs: FastAPI, LangChain, LangGraph, Streamlit\n• Databases: MongoDB, ChromaDB\n• Tools & Platforms: Git, Tableau, Power BI, Microsoft Azure",
                 chips: ['💼 Projects', '📜 Certifications', '🏠 Main Menu']
             },
             {
                 keys: ['project','built','shipped','work','portfolio','app','demo'],
-                reply: "💼 Featured Projects:\n\n🤖 J.A.R.V.I.S. — Voice-Controlled Agentic AI OS (Groq LLaMA 3.3 70B, OpenCV & MFCC Biometrics, React HUD)\n🌸 Flowers Knowledge RAG Chatbot (LangChain, Groq LLaMA 3.3 70B, Hugging Face, ChromaDB, Streamlit)\n📊 Zomato Restaurant Analysis Dashboard (51K+ Bangalore records, Power BI, Power Query)\n💹 AI-Powered Stock Market Multi-Agent System (Live!)\n🧠 NLP Sentiment Engine\n\nAll documented on GitHub!",
+                reply: "💼 Featured Projects:\n\n🤖 J.A.R.V.I.S. — Voice-Controlled Agentic AI OS (IEEE Paper & React HUD)\n📚 AI Learning Assistant — Progressive DSA Hint Tutor (IEEE Paper, FastAPI, Groq, ChromaDB)\n🌸 Flowers Knowledge RAG Chatbot (Live Demo)\n📊 Zomato Restaurant Analysis Dashboard (Power BI, 51K+ records)\n💹 AI-Powered Stock Market Multi-Agent System (Live Demo & IEEE Paper)\n\n📐 Mathematical Statistics & ML:\n• Breast Cancer MLP Neural Network (99.12% Test Acc)\n• Loan Risk Box-Cox & IQR/3-Sigma Normalization Pipeline\n• Diabetes Risk Logistic Regression & IQR Filtering\n• Advertising Spend Multiple Linear Regression (R² = 0.8749)\n• K-Means Clustering & 3-Sigma Outlier Analysis (Silhouette = 0.4722)",
                 chips: ['🌐 Live Demos', '🐙 GitHub', '📞 Contact']
             },
             {

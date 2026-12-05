@@ -216,12 +216,15 @@
             </div>
           </div>
           <div class="skill-group-tag" data-aos="fade-up" data-aos-delay="300">
-            <h3><i class="fas fa-chart-bar"></i> Data Science</h3>
+            <h3><i class="fas fa-chart-bar"></i> Data Science &amp; Statistics</h3>
             <div class="tags-wrap">
               <span class="skill-tag">Pandas</span>
               <span class="skill-tag">NumPy</span>
+              <span class="skill-tag">SciPy (Box-Cox)</span>
               <span class="skill-tag">Matplotlib</span>
               <span class="skill-tag">Seaborn</span>
+              <span class="skill-tag">Statistical Modeling</span>
+              <span class="skill-tag">IQR / 3-Sigma / Z-Score</span>
               <span class="skill-tag">Feature Engineering</span>
               <span class="skill-tag">Model Evaluation</span>
             </div>
@@ -382,6 +385,113 @@
                 <div class="card-links">
                   <a href="https://github.com/RAJ-15012006/ai-learning-assistant" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
                   <a href="learning_ASSISTANT.pdf" target="_blank" class="live-demo-btn"><i class="fas fa-file-pdf"></i> IEEE Paper</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <h3 class="projects-subhead" data-aos="fade-up" style="margin: 3.5rem 0 1.5rem; font-family: var(--font-display); font-size: 1.35rem; color: #fff; display: flex; align-items: center; gap: 0.75rem;">
+          <span style="color: var(--clr-cyan);">//</span> Mathematical Statistics &amp; Predictive Modeling
+        </h3>
+
+        <div class="bento-grid">
+          <!-- Stat Project 1: Breast Cancer Diagnosis Neural Network -->
+          <div class="bento-card tilt-element" data-aos="fade-up" data-aos-delay="100">
+            <div class="card-bg" style="background: linear-gradient(135deg, #0d1b2a, #1b263b);"></div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Breast Cancer Diagnosis Neural Network (MLP)</h3>
+                <div class="tech-stack">
+                  <span>Python</span><span>Scikit-Learn</span><span>MLPClassifier</span><span>StandardScaler</span><span>Confusion Matrix</span>
+                </div>
+              </div>
+              <p>Engineered a 3-hidden-layer Multi-Layer Perceptron (50-10-4) on 569 Wisconsin Breast Cancer records across 30 morphometric features with z-score standardization and label encoding. Achieved 99.12% test accuracy (98.46% train) with 100% malignant recall (74 TN, 1 FP, 0 FN, 39 TP).</p>
+              <div class="card-footer">
+                <canvas class="sparkline" id="spark7"></canvas>
+                <div class="card-links">
+                  <a href="https://github.com/RAJ-15012006/breast_cancer_data_model" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stat Project 2: Loan Risk Statistical Preprocessing & Box-Cox -->
+          <div class="bento-card tilt-element" data-aos="fade-up" data-aos-delay="200">
+            <div class="card-bg" style="background: linear-gradient(135deg, #101d2c, #1f2d3d);"></div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Loan Risk Statistical Normalization &amp; Box-Cox Pipeline</h3>
+                <div class="tech-stack">
+                  <span>Python</span><span>SciPy (Box-Cox)</span><span>IQR &amp; 3-Sigma</span><span>Feature Engineering</span><span>Seaborn</span>
+                </div>
+              </div>
+              <p>Designed a statistical preprocessing pipeline across 614 loan applications using skewness-aware mean/median/mode imputation, IQR &amp; 3-sigma outlier diagnostics, and parametric transformations—Log, Square Root, and Box-Cox (&lambda; = 0.0646)—alongside Label, Ordinal, and One-Hot encoding.</p>
+              <div class="card-footer">
+                <canvas class="sparkline" id="spark8"></canvas>
+                <div class="card-links">
+                  <a href="https://github.com/RAJ-15012006/Feature_Engineering" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stat Project 3: Diabetes Risk Prediction (Logistic Regression) -->
+          <div class="bento-card tilt-element" data-aos="fade-up" data-aos-delay="300">
+            <div class="card-bg" style="background: linear-gradient(135deg, #0b1622, #172a3a);"></div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Diabetes Risk Prediction — Logistic Regression &amp; IQR</h3>
+                <div class="tech-stack">
+                  <span>Python</span><span>Logistic Regression</span><span>IQR Filtering</span><span>StandardScaler</span><span>Statistical EDA</span>
+                </div>
+              </div>
+              <p>Built a clinical classification pipeline over 768 Pima Indian Diabetes records, resolving zero-inflated physiological anomalies via median imputation, treating skewed features with 1.5&times; IQR outlier filtering, and standardizing covariates for Logistic Regression (74.03% test accuracy).</p>
+              <div class="card-footer">
+                <canvas class="sparkline" id="spark9"></canvas>
+                <div class="card-links">
+                  <a href="https://github.com/RAJ-15012006/diabetes_prediction" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stat Project 4: Advertising Sales Multiple Linear Regression -->
+          <div class="bento-card tilt-element" data-aos="fade-up" data-aos-delay="400">
+            <div class="card-bg" style="background: linear-gradient(135deg, #121c2b, #1d2d44);"></div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Advertising Spend Modeling — Multiple Linear Regression</h3>
+                <div class="tech-stack">
+                  <span>Python</span><span>OLS Regression</span><span>Z-Score &amp; IQR</span><span>R&sup2; &amp; RMSE</span><span>Multivariate EDA</span>
+                </div>
+              </div>
+              <p>Performed univariate KDE, bivariate scatter, and multivariate pairplot diagnostics with IQR, 3-sigma, and Z-score (|Z| &gt; 3) outlier checks across 200 campaigns (TV, Radio, Newspaper). Fitted an OLS Multiple Linear Regression model achieving R&sup2; = 0.8749 (MSE = 4.11, MAE = 1.39, RMSE = 2.03).</p>
+              <div class="card-footer">
+                <canvas class="sparkline" id="spark10"></canvas>
+                <div class="card-links">
+                  <a href="https://github.com/RAJ-15012006" target="_blank" title="GitHub Profile"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stat Project 5: Unsupervised Iris Clustering & Statistical EDA (Wide) -->
+          <div class="bento-card tilt-element card-wide" data-aos="fade-up" data-aos-delay="500">
+            <div class="card-bg" style="background: linear-gradient(135deg, #091521, #14283d);"></div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Unsupervised K-Means Clustering, 3-Sigma Outlier Analysis &amp; Statistical EDA</h3>
+                <div class="tech-stack">
+                  <span>Python</span><span>K-Means</span><span>3-Sigma Rule</span><span>Elbow Method (WCSS)</span><span>Silhouette Score</span><span>KDE &amp; Pearson Correlation</span>
+                </div>
+              </div>
+              <p>Applied normality-verified parametric &mu; &plusmn; 3&sigma; bounds ([1.745, 4.367]) for upper-tail outlier imputation and z-score standardization (StandardScaler), then identified optimal k = 3 clusters via the Elbow Method (WCSS across k = 2..10), achieving a Silhouette Score of 0.4722. Paired with a complete Seaborn/Matplotlib visual statistics suite covering KDE distributions, box/violin/swarm plots, pairplots, and Pearson correlation heatmaps.</p>
+              <div class="card-footer">
+                <canvas class="sparkline" id="spark11"></canvas>
+                <div class="card-links">
+                  <a href="https://github.com/RAJ-15012006" target="_blank" title="GitHub Profile"><i class="fab fa-github"></i></a>
                 </div>
               </div>
             </div>

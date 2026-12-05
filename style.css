@@ -903,6 +903,13 @@ body:hover .cursor-dot {
   max-height: 50px;
 }
 
+.card-links {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
 .card-links a {
   display: inline-flex;
   align-items: center;
@@ -913,6 +920,13 @@ body:hover .cursor-dot {
   background: rgba(255,255,255,0.05);
   color: #fff;
   transition: var(--transition);
+}
+
+.card-links a.live-demo-btn {
+  width: auto;
+  height: auto;
+  padding: 0.45rem 0.9rem;
+  border-radius: 20px;
 }
 
 .card-links a:hover {
